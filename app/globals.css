@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 240 10% 4%;
+  --foreground: 210 40% 98%;
+  --card: 240 10% 7%;
+  --border: 240 6% 18%;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  color: hsl(var(--foreground));
+  background:
+    radial-gradient(1200px 800px at 20% 10%, rgba(124, 58, 237, 0.28), transparent 60%),
+    radial-gradient(1000px 700px at 80% 0%, rgba(59, 130, 246, 0.22), transparent 55%),
+    radial-gradient(900px 700px at 50% 100%, rgba(16, 185, 129, 0.10), transparent 55%),
+    hsl(var(--background));
+}
+
+::selection {
+  background: rgba(124, 58, 237, 0.35);
+}
+
+
